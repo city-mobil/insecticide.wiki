@@ -8,9 +8,3 @@ Insecticide is a tool suite for [Redis](https://redis.io/) profiling. It finds a
 
 ## Features
 * Profiling redis configuration
-
-## Contributing
-Feel free to open issues and pull requests with your ideas.
-
-## License
-Insecticide is provided under the [MIT License](https://github.com/lartie/insecticide/blob/master/LICENSE).
