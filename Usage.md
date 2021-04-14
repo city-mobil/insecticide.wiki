@@ -1,5 +1,3 @@
-# Usage
-
 ## Profiling redis configuration
 
 ```shell
